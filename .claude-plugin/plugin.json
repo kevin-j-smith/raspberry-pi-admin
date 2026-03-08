@@ -1,0 +1,8 @@
+{
+  "name": "raspberry-pi-admin",
+  "version": "1.0.0",
+  "description": "Raspberry Pi OS and home lab cluster administration with Pi-hole HA support",
+  "author": {
+    "name": "Kevin J. Smith"
+  }
+}

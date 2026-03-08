@@ -1,0 +1,6 @@
+# Normalize line endings on checkout
+* text=auto
+
+# Bash scripts must stay LF (CRLF breaks shebang execution in WSL)
+*.sh text eol=lf
+.githooks/pre-commit text eol=lf
